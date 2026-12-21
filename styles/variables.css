@@ -37,10 +37,10 @@
     /*==========Fonts==========*/
     /*=========================*/
 
-    --font-paragraph: BeepSans;
-    --font-heading1: BeepSans;
-    --font-topnav: BeepSans;
-    --font-code: Neon;
+    --font-paragraph: BeepSans, sans-serif;
+    --font-heading1: BeepSans, sans-serif;
+    --font-topnav: BeepSans, sans-serif;
+    --font-code: Neon, monospace;
 }
 
 @font-face {

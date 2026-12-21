@@ -1,4 +1,4 @@
-var loading_loop_interval;
+let loading_loop_interval;
 
 function loading_indicator()
 {
@@ -11,13 +11,13 @@ function loading_indicator()
 
 function loading_loop()
 {
-    elements = document.getElementsByClassName('loading-indicator-text');
+    let elements = document.getElementsByClassName('loading-indicator-text');
 
-    if(elements.length == 0) {
+    if(elements.length === 0) {
         clearInterval(loading_loop_interval);
     }
 
-    for(i = 0; i < elements.length; i++) {
+    for(let i = 0; i < elements.length; i++) {
         switch(elements[0].textContent) {
             case 'Loading': elements[0].textContent = 'Loading.'; break;
             case 'Loading.': elements[0].textContent = 'Loading..'; break;

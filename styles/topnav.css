@@ -41,7 +41,6 @@
         float: right;
         display: block;
         background-image: url(/icon/burger-menu.svg);
-        background-size: contain;
         background-repeat: no-repeat;
         background-position: center;
         background-size: 70%;
@@ -58,7 +57,6 @@
         right: 0;
         top: 0;
         background-image: url(/icon/close.svg);
-        background-size: contain;
         background-repeat: no-repeat;
         background-position: center;
         background-size: 70%;

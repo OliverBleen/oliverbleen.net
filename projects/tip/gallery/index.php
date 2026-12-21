@@ -31,10 +31,10 @@
 
 <script type="text/javascript">
   function iframeLoaded(actually_loaded = false) {
-      var iFrameID = document.getElementById('iframe-albums-list');
+      const iFrameID = document.getElementById('iframe-albums-list');
       if(iFrameID) {
           iFrameID.width = document.body.scrollWidth;
-          var newHeight = iFrameID.contentWindow.document.body.children[0].scrollHeight + 51 ;
+          const newHeight = iFrameID.contentWindow.document.body.children[0].scrollHeight + 51 ;
           if(newHeight > 600)
             iFrameID.height = newHeight + "px";
           else
