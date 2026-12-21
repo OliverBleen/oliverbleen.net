@@ -13,3 +13,9 @@
 .link-container a:active { /* link while clicked */
     color: var(--link-active);
 }
+
+.link-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
