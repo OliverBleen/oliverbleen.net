@@ -66,6 +66,11 @@ body{
     color: var(--white);
 }
 
+.projects .link-container:not(:first-of-type){
+    border-top: .125rem solid var(--accent-light);
+    margin-top: 2rem;
+}
+
 .ico-link-external:after{
     background-image: url(/icon/external-link.svg);
     display: inline-block;

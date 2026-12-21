@@ -45,7 +45,7 @@
     <div class="text-box">
       <h1>Oops x3</h1>
       <p>This page is not yet finished, sowwy x3</p>
-      <p>Come back soon to see if it was finished :3</p>
+      <p>Come back later to see if it was finished :3</p>
     </div>
 
     <div class ="topnav" id="TopNav">
